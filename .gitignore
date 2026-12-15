@@ -1,0 +1,32 @@
+# ── DATA PRIBADI (jangan pernah di-push) ───────────────────────────
+# Isi situs, semua foto/dokumen unggahan, hash password, dan cadangan.
+storage/
+.env
+.env.*
+
+# ── Hasil build & alat lokal ───────────────────────────────────────
+dist/
+bin/
+.wrangler/
+node_modules/
+*.log
+*.tmp
+
+# ── Jaring pengaman: repo ini tidak berisi foto/dokumen/arsip ───────
+# Semua media hidup di storage/. Bila salah menaruh file di folder lain,
+# git tetap mengabaikannya. (Pakai `git add -f` bila memang disengaja.)
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.webp
+*.heic
+*.pdf
+*.zip
+*.rar
+*.7z
+*.exe
+
+# ── Sistem operasi ─────────────────────────────────────────────────
+.DS_Store
+Thumbs.db

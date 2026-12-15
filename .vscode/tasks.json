@@ -1,0 +1,25 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Jalankan website",
+      "type": "shell",
+      "command": "npm start",
+      "isBackground": true,
+      "problemMatcher": [],
+      "group": { "kind": "build", "isDefault": true }
+    },
+    {
+      "label": "Cek keamanan sebelum push",
+      "type": "shell",
+      "command": "npm run check:push",
+      "problemMatcher": []
+    },
+    {
+      "label": "Bagikan online (tautan publik)",
+      "type": "shell",
+      "command": "npm run share:win",
+      "problemMatcher": []
+    }
+  ]
+}

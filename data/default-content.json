@@ -1,0 +1,143 @@
+{
+  "site": {
+    "title": "Nama Anda – Profesi Anda",
+    "description": "Portofolio Nama Anda. Ringkasan singkat tentang keahlian dan lokasi Anda.",
+    "name": "Nama Anda",
+    "favicon": "🛰️",
+    "photo": "",
+    "badge1": "📍 Kota Anda",
+    "badge2": "5+ tahun pengalaman",
+    "photo2": "",
+    "photo2_label": "Label foto 2",
+    "photo3": "",
+    "photo3_label": "Label foto 3"
+  },
+  "hero": {
+    "status": "Terbuka untuk peluang baru",
+    "hi": "Halo 👋, saya",
+    "first": "Nama",
+    "last": "Anda",
+    "role": "Profesi Anda di",
+    "company": "Perusahaan Anda",
+    "sub": "Tulis satu-dua kalimat singkat tentang apa yang Anda kerjakan dan nilai yang Anda bawa.",
+    "cta1": "Hubungi Saya",
+    "cta2": "Lihat Portfolio"
+  },
+  "about": {
+    "title": "Judul bagian tentang saya",
+    "lead": "Perkenalan singkat: pengalaman, bidang keahlian, dan hal yang membuat Anda berbeda.",
+    "stats": [
+      { "value": "5+", "label": "tahun pengalaman" },
+      { "value": "10+", "label": "proyek diselesaikan" }
+    ],
+    "spec_title": "Spesialisasi & keahlian inti",
+    "spec_lead": "Keahlian yang Anda pakai setiap hari.",
+    "specs": [
+      {
+        "icon": "🛠️",
+        "title": "Keahlian pertama",
+        "desc": "Penjelasan singkat tentang keahlian ini.",
+        "big": "Sorotan",
+        "big_label": "keterangan sorotan",
+        "color": "blue",
+        "chips": ["Keahlian A", "Keahlian B"],
+        "at": []
+      }
+    ],
+    "contrib_title": "Kontribusi profesional",
+    "contrib": "Ceritakan kontribusi utama Anda di tempat kerja.",
+    "connect_title": "Mari terkoneksi"
+  },
+  "portfolio": {
+    "visible": true,
+    "title": "Portfolio",
+    "lead": "Pekerjaan dan tanggung jawab utama yang pernah Anda jalankan.",
+    "items": [
+      {
+        "icon": "📁",
+        "title": "Judul proyek",
+        "desc": "Deskripsi singkat proyek.",
+        "tag": "Kategori · Teknologi",
+        "img": ""
+      }
+    ]
+  },
+  "gallery": {
+    "visible": true,
+    "title": "Galeri",
+    "lead": "Potret pekerjaan sehari-hari. Klik foto untuk memperbesar.",
+    "items": []
+  },
+  "docs": {
+    "visible": true,
+    "title": "Dokumen & lampiran",
+    "lead": "Sertifikat, CV, dan berkas pendukung portofolio.",
+    "items": []
+  },
+  "education": {
+    "visible": true,
+    "title": "Pendidikan & sertifikasi",
+    "lead": "Dasar pengetahuan yang Anda bangun dan terus asah.",
+    "items": [
+      { "icon": "🎓", "title": "Nama sekolah / sertifikasi", "desc": "Jenjang · Tahun" }
+    ]
+  },
+  "experience": {
+    "visible": true,
+    "title": "Pengalaman kerja",
+    "lead": "Riwayat posisi, dari yang terbaru.",
+    "jobs": [
+      {
+        "title": "Jabatan",
+        "company": "Nama Perusahaan",
+        "period": "Januari 2024 – sekarang",
+        "current": true,
+        "url": "",
+        "logo": "",
+        "points": ["Tanggung jawab atau pencapaian utama."]
+      }
+    ],
+    "extra_icon": "",
+    "extra_title": "",
+    "extra_text": ""
+  },
+  "brands": {
+    "items": []
+  },
+  "contact": {
+    "title": "Mari bicara.",
+    "text": "Berbasis di kota Anda. Email adalah cara tercepat menghubungi saya.",
+    "email": "email@contoh.com",
+    "linkedin": "",
+    "whatsapp": ""
+  },
+  "footer": {
+    "desc": "Profesi Anda · bidang keahlian Anda.",
+    "location": "Kota, Negara",
+    "owner": "Nama Anda"
+  },
+  "ui": {
+    "nav_home": "Beranda",
+    "nav_about": "Tentang Saya",
+    "nav_portfolio": "Portfolio",
+    "nav_gallery": "Galeri",
+    "nav_docs": "Dokumen",
+    "nav_education": "Pendidikan",
+    "nav_experience": "Pengalaman",
+    "nav_contact": "Kontak",
+    "theme_button": "Tema",
+    "photos_hint": "↻ Klik foto untuk memutar",
+    "applied_at": "Diterapkan di",
+    "badge_current": "Terbaru",
+    "doc_view_image": "Lihat foto ↗",
+    "doc_view_file": "Buka dokumen ↗",
+    "gallery_all": "Semua",
+    "gallery_prev": "‹ Sebelumnya",
+    "gallery_next": "Lanjut ›",
+    "gallery_showing": "Menampilkan {from}–{to} dari {total} foto",
+    "footer_links": "Tautan",
+    "footer_contact": "Hubungi saya",
+    "footer_top": "Kembali ke atas ↑",
+    "footer_rights": "Semua hak dilindungi."
+  }
+}
